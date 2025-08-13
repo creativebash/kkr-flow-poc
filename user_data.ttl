@@ -1,0 +1,28 @@
+@prefix : <http://flow-project.org/lagosfood#> .
+@prefix user1: <http://flow-project.org/users/tunde/> .
+@prefix user2: <http://flow-project.org/users/amaka/> .
+@prefix user3: <http://flow-project.org/users/bayo/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Tunde shares his go-to Buka
+user1:MamasKitchen  a :Restaurant ;
+    rdfs:label "Mama's Kitchen" ;
+    :servesCuisine :Nigerian ;
+    :locatedIn :Mainland ;
+    :hasPriceRange :Affordable .
+
+# Amaka shares her favorite spot for a nice dinner
+user2:TheGrillHouse a :Restaurant ;
+    rdfs:label "The Grill House VI" ;
+    :servesCuisine :Nigerian, :Continental ; # Note: It can serve multiple cuisines
+    :locatedIn :Island ;
+    :hasPriceRange :Pricey ;
+    :catersTo :Halal .
+
+# Bayo shares a spot he knows is good for his vegetarian friend
+user3:ZenGarden a :Restaurant ;
+    rdfs:label "Zen Garden" ;
+    :servesCuisine :Asian ;
+    :locatedIn :Island ;
+    :hasPriceRange :MidRange ;
+    :catersTo :VegetarianFriendly .

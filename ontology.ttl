@@ -1,0 +1,35 @@
+@prefix : <http://flow-project.org/lagosfood#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# --- Classes (The main concepts) ---
+:Restaurant         a owl:Class .
+:Cuisine            a owl:Class .
+:Location           a owl:Class .
+:PriceRange         a owl:Class .
+:DietarySuitability a owl:Class .
+
+# --- Properties (The relationships) ---
+:servesCuisine      a owl:ObjectProperty .
+:locatedIn          a owl:ObjectProperty .
+:hasPriceRange      a owl:ObjectProperty .
+:catersTo           a owl:ObjectProperty .
+
+# --- Specific Instances of our Concepts ---
+# Locations in Lagos
+:Island             a :Location .
+:Mainland           a :Location .
+
+# Types of Cuisine
+:Nigerian           a :Cuisine .
+:Continental        a :Cuisine .
+:Asian              a :Cuisine .
+
+# Price Ranges
+:Affordable         a :PriceRange .
+:MidRange           a :PriceRange .
+:Pricey             a :PriceRange .
+
+# Dietary Suitability
+:VegetarianFriendly a :DietarySuitability .
+:Halal              a :DietarySuitability .
